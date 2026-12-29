@@ -31,3 +31,8 @@ a { color: var(--green); }
 .contact { font-size: 20px; font-weight: 600; }
 nav { margin-top: 48px; color: var(--muted); font-size: 15px; }
 nav a { margin-right: 16px; }
+.get { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.get .contact, .get .muted { margin: 0 0 8px; }
+.badge { height: 48px; width: auto; margin-top: 8px; display: block; }
+.qr { width: 132px; height: 132px; border-radius: 12px; flex: none; }
+@media (max-width: 600px) { .qr { display: none; } }
